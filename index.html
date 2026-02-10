@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reserach Lab Kumarkhali</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    overflow: hidden;
+}
+
+/* Animated Gradient Background */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 40px rgba(0,0,0,0.3);
+}
+
+/* Neon Glow Text */
+.title {
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: white;
+    text-shadow:
+        0 0 10px #fff,
+        0 0 20px #ff00ff,
+        0 0 40px #00ffff,
+        0 0 60px #ff00ff;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow:
+            0 0 10px #fff,
+            0 0 20px #ff00ff,
+            0 0 40px #00ffff;
+    }
+    to {
+        text-shadow:
+            0 0 20px #fff,
+            0 0 30px #00ffff,
+            0 0 60px #ff00ff;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .title {
+        font-size: 42px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="title">Reserach Lab Kumarkhali</div>
+</div>
+
+</body>
+</html>
